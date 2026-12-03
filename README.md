@@ -94,22 +94,32 @@ I'm **Le Duc Chinh**, a Computer Science student at **Hanoi University of Scienc
 
 ## 📌 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/9hdzprovip/CNPM_quanlydancu">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=9hdzprovip&repo=CNPM_quanlydancu&theme=tokyonight&hide_border=true&border_radius=10" alt="Residential Management" />
-  </a>
-  <a href="https://github.com/9hdzprovip/Employee-management-system-back-end">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=9hdzprovip&repo=Employee-management-system-back-end&theme=tokyonight&hide_border=true&border_radius=10" alt="Employee Management — Backend" />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/9hdzprovip/OOP-Game_Bros-Crush">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=9hdzprovip&repo=OOP-Game_Bros-Crush&theme=tokyonight&hide_border=true&border_radius=10" alt="Bros||Crush" />
-  </a>
-  <a href="https://github.com/9hdzprovip/library-management">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=9hdzprovip&repo=library-management&theme=tokyonight&hide_border=true&border_radius=10" alt="Library Management" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/9hdzprovip/Employee-management-system-back-end">🏢 Employee Management System</a></h3>
+      <p>Role-based platform for employee records, departments, attendance, leave requests and payroll, with Excel attendance import.</p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/9hdzprovip/library-management">📚 Library Management System</a></h3>
+      <p>Full-stack app for books, authors, categories and borrow records, with consistent availability tracking and overdue handling.</p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/9hdzprovip/CNPM_quanlydancu">🏘️ Residential Management</a></h3>
+      <p>REST APIs for household and resident records, JWT auth with Admin / Team Leader / Accountant roles and contribution collection.</p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/9hdzprovip/OOP-Game_Bros-Crush">🎮 Bros||Crush</a></h3>
+      <p>2D side-scrolling platformer inspired by Super Mario Bros: movement, collisions, scoring and levels.</p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/LibGDX-E74A45?style=flat-square&logo=libgdx&logoColor=white" alt="LibGDX" /> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" /></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
