@@ -126,11 +126,8 @@ I'm **Le Duc Chinh**, a Computer Science student at **Hanoi University of Scienc
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/9hdzprovip/9hdzprovip/metrics/github-metrics.svg" alt="GitHub metrics" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/9hdzprovip/9hdzprovip/metrics/github-languages.svg" alt="Most used languages" />
+  <img width="49%" valign="top" src="https://raw.githubusercontent.com/9hdzprovip/9hdzprovip/metrics/github-metrics.svg" alt="GitHub activity" />
+  <img width="49%" valign="top" src="https://raw.githubusercontent.com/9hdzprovip/9hdzprovip/metrics/github-languages.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
