@@ -96,6 +96,13 @@ I'm **Le Duc Chinh**, a Computer Science student at **Hanoi University of Scienc
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/9hdzprovip/datakit-mcp-chat">🤖 DAC Ads Analytics Chatbot · datakit</a></h3>
+      <p>Chatbot answering natural-language questions over <b>45.5M rows</b> of Google Ads Transparency data. The LLM never writes SQL: it picks predefined metrics, groupings and filters via tool calling, and an <b>MCP server</b> compiles them into read-only PostgreSQL queries. Generalised into <b>datakit</b>, which turns any BigQuery dataset into a chatbot from a single YAML file.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/LibreChat-5A67D8?style=flat-square&logo=chatbot&logoColor=white" alt="LibreChat" /></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/9hdzprovip/Employee-management-system-back-end">🏢 Employee Management System</a></h3>
       <p>Role-based platform for employee records, departments, attendance, leave requests and payroll, with Excel attendance import.</p>
