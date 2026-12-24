@@ -100,33 +100,54 @@ I'm **Le Duc Chinh**, a Computer Science student at **Hanoi University of Scienc
       <h3><a href="https://github.com/9hdzprovip/datakit-mcp-chat">🤖 Datakit — Chat with Any Dataset</a></h3>
       <p>Engine that turns any BigQuery dataset into a chatbot from a <b>single YAML file</b>. The LLM never writes SQL: it picks predefined metrics, groupings and filters via tool calling, and an <b>MCP server</b> compiles them into read-only PostgreSQL queries. Powers 4 chatbots (ads analytics over <b>45.5M rows</b>, e-commerce, political ads, bike sharing).</p>
       <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/MCP-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white" alt="MCP" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white" alt="BigQuery" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/LibreChat-5A67D8?style=flat-square&logo=chatbot&logoColor=white" alt="LibreChat" /></p>
+      <p align="center"><a href="https://github.com/9hdzprovip/datakit-mcp-chat"><img src="assets/datakit.webp" width="640" alt="Datakit chatbot listing the top advertisers in Germany" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/9hdzprovip/Employee-management-system-back-end">🏢 Employee Management System</a></h3>
+      <a href="https://github.com/9hdzprovip/employee-management-system"><img src="assets/employee.webp" width="100%" alt="Employee Management System: monthly overview" /></a>
+      <h3><a href="https://github.com/9hdzprovip/employee-management-system">🏢 Employee Management System</a></h3>
       <p>Role-based platform for employee records, departments, attendance, leave requests and payroll, with Excel attendance import.</p>
-      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/9hdzprovip/library-management">📚 Library Management System</a></h3>
-      <p>Full-stack app for books, authors, categories and borrow records, with consistent availability tracking and overdue handling.</p>
+      <a href="https://github.com/9hdzprovip/library-management-system"><img src="assets/library.webp" width="100%" alt="Library Management System: book catalog" /></a>
+      <h3><a href="https://github.com/9hdzprovip/library-management-system">📚 Library Management System</a></h3>
+      <p>Full-stack app for borrowing, FIFO reservations, overdue fines and reader accounts, with locking that keeps stock correct.</p>
       <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/9hdzprovip/CNPM_quanlydancu">🏘️ Residential Management</a></h3>
-      <p>REST APIs for household and resident records, JWT auth with Admin / Team Leader / Accountant roles and contribution collection.</p>
-      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /></p>
+      <a href="https://github.com/9hdzprovip/resident-management-system"><img src="assets/resident.webp" width="100%" alt="Residential Management: fee collection by household" /></a>
+      <h3><a href="https://github.com/9hdzprovip/resident-management-system">🏘️ Residential Management</a></h3>
+      <p>Household and resident records, fee collection with online payment, Excel/PDF reports and a portal for residents.</p>
+      <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/JWT-111827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/9hdzprovip/OOP-Game_Bros-Crush">🎮 Bros||Crush</a></h3>
-      <p>2D side-scrolling platformer inspired by Super Mario Bros: movement, collisions, scoring and levels.</p>
+      <a href="https://github.com/9hdzprovip/bros-crush-platformer"><img src="assets/bros-crush.webp" width="100%" alt="Bros||Crush: the knight fighting a goblin" /></a>
+      <h3><a href="https://github.com/9hdzprovip/bros-crush-platformer">🎮 Bros||Crush</a></h3>
+      <p>2D action-platformer with 4 levels, a boss fight and two endings. <a href="https://youtu.be/_yIsIZmzkaY">Watch the demo</a>.</p>
       <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/LibGDX-E74A45?style=flat-square&logo=libgdx&logoColor=white" alt="LibGDX" /> <img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle" /></p>
     </td>
   </tr>
 </table>
+
+<details>
+  <summary><b>More screenshots</b></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%"><img src="assets/employee-payroll.webp" width="100%" alt="Employee Management System: monthly payroll" /></td>
+      <td width="50%"><img src="assets/library-dashboard.webp" width="100%" alt="Library Management System: dashboard" /></td>
+    </tr>
+    <tr>
+      <td width="50%"><img src="assets/resident-dashboard.webp" width="100%" alt="Residential Management: population overview" /></td>
+      <td width="50%"><a href="https://9hdzprovip.bbroot.com"><img src="assets/portfolio.webp" width="100%" alt="Portfolio website" /></a></td>
+    </tr>
+  </table>
+  <p><sub>All people and figures in the management systems are sample data.</sub></p>
+</details>
 
 ---
 
