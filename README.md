@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://9hdzprovip.bbroot.com"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://chinhld.id.vn"><img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/9hdzprovip"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <img src="https://komarev.com/ghpvc/?username=9hdzprovip&style=for-the-badge&color=1F6FEB&label=Profile+views" alt="Profile views" />
 </p>
@@ -143,7 +143,7 @@ I'm **Le Duc Chinh**, a Computer Science student at **Hanoi University of Scienc
     </tr>
     <tr>
       <td width="50%"><img src="assets/resident-dashboard.webp" width="100%" alt="Residential Management: population overview" /></td>
-      <td width="50%"><a href="https://9hdzprovip.bbroot.com"><img src="assets/portfolio.webp" width="100%" alt="Portfolio website" /></a></td>
+      <td width="50%"><a href="https://chinhld.id.vn"><img src="assets/portfolio.webp" width="100%" alt="Portfolio website" /></a></td>
     </tr>
   </table>
   <p><sub>All people and figures in the management systems are sample data.</sub></p>
